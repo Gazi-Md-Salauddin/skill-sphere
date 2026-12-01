@@ -27,7 +27,8 @@ const Navbar = () => {
         await authClient.signOut();
     };
     return (
-        <div className="flex py-2 justify-between bg-base-100 shadow-sm">
+        <div className="container mx-auto flex py-2 justify-between bg-base-100 shadow-sm">
+
             {/*dropdown menu*/}
             <div className="pl-4 md:hidden">
                 <div className="dropdown">
@@ -60,12 +61,12 @@ const Navbar = () => {
                         {!user && (
                             <ul className="flex gap-2 pr-4">
                                 <li>
-                                    <Link href={"/login"} className="btn">
+                                    <Link href={"/login"} className="btn bg-purple-500 text-white">
                                         Login
                                     </Link>
                                 </li>
                                 <li>
-                                    <Link href={"/register"} className="btn">
+                                    <Link href={"/register"} className="btn bg-purple-500 text-white">
                                         Register
                                     </Link>
                                 </li>
@@ -102,7 +103,7 @@ const Navbar = () => {
 
             {/*Logo*/}
             <div className="flex justify-center md:pl-4">
-                <a className="btn btn-ghost text-xl text-purple-500">SkillSphere</a>
+                <a className="btn btn-ghost text-xl text-purple-600">SkillSphere</a>
             </div>
 
             {/*Navbar for large screen*/}
@@ -112,18 +113,17 @@ const Navbar = () => {
                 </ul>
             </div>
 
-            {/*Search*/}
             <div className="pr-4 md:flex justify-between gap-2">
                 <div>
                     {!user && (
                         <ul className="hidden md:flex gap-2 md:pr-4">
                             <li>
-                                <Link href={"/login"} className="btn">
+                                <Link href={"/login"} className="btn bg-purple-500 text-white">
                                     Login
                                 </Link>
                             </li>
                             <li>
-                                <Link href={"/register"} className="btn">
+                                <Link href={"/register"} className="btn bg-purple-500 text-white">
                                     Register
                                 </Link>
                             </li>

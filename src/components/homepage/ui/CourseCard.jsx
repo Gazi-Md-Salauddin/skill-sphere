@@ -4,7 +4,7 @@ import Link from "next/link";
 
 const CourseCard = ({ course }) => {
     return (
-        <div className="card bg-base-100 w-full shadow-sm mx-auto">
+        <div className="card bg-base-100 w-full shadow-sm mx-auto hover:shadow-lg transition-shadow duration-300">
             <figure>
                 <img src={course.image} alt={course.title} />
             </figure>
@@ -22,7 +22,7 @@ const CourseCard = ({ course }) => {
                 <div className="flex justify-between items-center">
                     <p>{course.instructor}</p>
                     <Link href={`/courses/${course.id}`}>
-                        <button className="btn btn-outline">
+                        <button className="btn btn-outline hover:bg-purple-500 hover:text-white hover:border-none">
                             View Details
                         </button>
                     </Link>

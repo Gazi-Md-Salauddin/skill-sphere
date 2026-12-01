@@ -32,7 +32,7 @@ const TrendingCourses = async () => {
                         <div className="flex justify-between items-center">
                             <p>{course.instructor}</p>
                             <Link href={`/courses/${course.id}`}>
-                                <button className="btn btn-outline">
+                                <button className="btn btn-outline hover:bg-purple-500 hover:text-white transition-all duration-300">
                                     View Details
                                 </button>
                             </Link>

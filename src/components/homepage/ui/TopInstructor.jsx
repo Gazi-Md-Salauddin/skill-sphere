@@ -43,7 +43,7 @@ const TopInstructor = () => {
                 {instructors.map(ins => (
                     <div
                         key={ins.id}
-                        className="card bg-base-100 w-full shadow-sm"
+                        className="card bg-base-100 w-full shadow-sm border border-gray-200 hover:shadow-lg transition-shadow duration-300"
                     >
                         <figure className="px-10 pt-10">
                             <img

@@ -7,16 +7,16 @@ import { motion } from "framer-motion";
 
 const Banner = () => {
     return (
-        <div className="px-4 space-y-4 md:flex justify-between items-center mt-8">
+        <div className="container mx-auto px-4 space-y-6 md:flex justify-between items-center mt-8">
             <motion.div initial={{ opacity: 0, y: 40 }}
-        whileInView={{ opacity: 1, y: 0 }}
-                    transition={{ duration: 0.6 }}
-                    viewport={{ once: true, amount: 0.3 }} className="space-y-4">
+                whileInView={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.6 }}
+                viewport={{ once: true, amount: 0.3 }} className="space-y-4">
                 <h1
-                    
+
                     className="text-3xl font-bold"
                 >
-                    Up Your <span className="text-purple-500">Skills</span> To{" "}
+                    Up Your <span className="text-purple-500">Skills</span> <br /> To{" "}
                     {""}
                     <span className="text-purple-500">Advance</span> Your {""}
                     <span className="text-purple-500">Career</span> Path
@@ -38,8 +38,8 @@ const Banner = () => {
                 </div>
             </motion.div>
             <motion.div initial={{ opacity: 0, y: 40 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    transition={{ duration: 0.6 }} className="flex justify-center">
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.6 }} className="flex justify-center">
                 <Image src={Hero} alt="Hero image" width={500} height={500} />
             </motion.div>
         </div>

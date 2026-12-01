@@ -21,7 +21,7 @@ const SearchField = ({courses = []}) => {
     };
 
     return (
-        <div className="flex justify-center items-center">
+        <div className="flex justify-center items-center w-full">
             <label className="input">
                 <svg
                     className="h-[1em] opacity-50"

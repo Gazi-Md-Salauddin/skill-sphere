@@ -29,7 +29,7 @@ export default function RootLayout({ children }) {
     >
       <body className="min-h-full">
         <Navbar/>
-        <main className="max-w-4xl mx-auto">{children}</main>
+        <main className="container mx-auto">{children}</main>
         <Footer/>
         <ToastContainer />
         </body>
